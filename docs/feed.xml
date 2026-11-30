@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>APAC Legal Digest - Week of 22 November 2026</title>
+    <title>APAC Legal Digest - Week of 29 November 2026</title>
     <link>https://legal-digest.local/</link>
     <description>Weekly legal and regulatory news digest for global technology companies operating in Asia-Pacific. Covering Australia, Singapore, Japan, and other APAC jurisdictions.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 00:35:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:45:18 +0000</lastBuildDate>
     <ttl>10080</ttl>
     <item>
-      <title>[ENFORCEMENT] [Law Firm] When Competition Meets Consumer Protection: Europe’s Expanding Playbook on Algorithmic Pricing | Freshfields</title>
-      <link>https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/when-competition-meets-consumer-protection-europes-expanding-playbook-on-algori-102o8iv</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <title>[NEW LAW] [Law Firm] Digital Fairness Act What the first draft means for businesses - Bird &amp; Bird</title>
+      <link>https://www.twobirds.com/en/insights/2026/digital-fairness-act-what-the-first-draft-means-for-businesses</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <category>Australia</category>
       <category>AI/ML</category>
       <category>Data Privacy</category>
-      <category>Competition</category>
-      <description>Finally, competition authorities may take unlawful personalized pricing behavior under the General Data Protection Regulation (General Data Protection Regulation (GDPR)) into account when establishing an abuse of dominance under Article 102 TFEU. Beyond classic antitrust enforcement, algorithmic pricing sits at the centre of a converging web of European digital, consumer, and data protection rules. Enforcers are no longer looking only at collusion or market power; they are policing the data inputs that fuel pricing engines and the consumer-facing tactics used to display those prices.</description>
+      <category>E-commerce</category>
+      <description>Today’s rules form a patchwork: The Digital Services Act (“DSA”) bans dark patterns, but only on online platforms, and it steps back where consumer law or the General Data Protection Regulation ...</description>
       <content:encoded><![CDATA[
         <h2>Key Takeaways</h2>
         <ul>
@@ -24,55 +24,14 @@
         </ul>
         <h2>Practical Impact</h2>
         <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
-        <p><em>Country: <strong>Australia</strong> | Topics: <strong>AI/ML</strong>, <strong>Data Privacy</strong>, <strong>Competition</strong></em></p>
-        <p><a href="https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/when-competition-meets-consumer-protection-europes-expanding-playbook-on-algori-102o8iv">Read full article &rarr;</a></p>
-      ]]></content:encoded>
-    </item>
-    <item>
-      <title>[ANALYSIS] [Regulator] Australian Securities and Investments Commission (ASIC) updates financial complaints dashboard with January to June 2026 data | ASIC</title>
-      <link>https://www.asic.gov.au/about-asic/news-centre/news-items/asic-updates-financial-complaints-dashboard-with-january-to-june-2026-data</link>
-      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-      <category>Australia</category>
-      <category>AI/ML</category>
-      <category>Corporate Governance</category>
-      <category>Telecom</category>
-      <description>Australian Securities and Investments Commission (ASIC) has updated its Internal Dispute Resolution (IDR) dashboard to include complaints open, received or closed between 1 January and 30 June 2026, reflecting the most recent data reported by financial firms.</description>
-      <content:encoded><![CDATA[
-        <h2>Key Takeaways</h2>
-        <ul>
-          <li>Review AI governance frameworks for Australia market requirements</li>
-          <li>Assess disclosure obligations for AI-powered features</li>
-        </ul>
-        <h2>Practical Impact</h2>
-        <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
-        <p><em>Country: <strong>Australia</strong> | Topics: <strong>AI/ML</strong>, <strong>Corporate Governance</strong>, <strong>Telecom</strong></em></p>
-        <p><a href="https://www.asic.gov.au/about-asic/news-centre/news-items/asic-updates-financial-complaints-dashboard-with-january-to-june-2026-data">Read full article &rarr;</a></p>
-      ]]></content:encoded>
-    </item>
-    <item>
-      <title>[NEW LAW] [Regulator] Australian Prudential Regulation Authority (APRA) and Australian Securities and Investments Commission (ASIC) release final guidance to streamline FAR reporting | APRA</title>
-      <link>https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Australia</category>
-      <category>AI/ML</category>
-      <category>AML</category>
-      <description>The Australian Prudential Regulation Authority (Australian Prudential Regulation Authority (APRA)) is the prudential regulator of the financial services industry. It oversees banks, mutuals, general insurance and reinsurance companies, life insurance, private health insurers, friendly societies, and most members of the superannuation industry.</description>
-      <content:encoded><![CDATA[
-        <h2>Key Takeaways</h2>
-        <ul>
-          <li>Review AI governance frameworks for Australia market requirements</li>
-          <li>Assess disclosure obligations for AI-powered features</li>
-        </ul>
-        <h2>Practical Impact</h2>
-        <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
-        <p><em>Country: <strong>Australia</strong> | Topics: <strong>AI/ML</strong>, <strong>AML</strong></em></p>
-        <p><a href="https://www.apra.gov.au/news-and-publications/apra-and-asic-release-final-guidance-streamline-far-reporting">Read full article &rarr;</a></p>
+        <p><em>Country: <strong>Australia</strong> | Topics: <strong>AI/ML</strong>, <strong>Data Privacy</strong>, <strong>E-commerce</strong></em></p>
+        <p><a href="https://www.twobirds.com/en/insights/2026/digital-fairness-act-what-the-first-draft-means-for-businesses">Read full article &rarr;</a></p>
       ]]></content:encoded>
     </item>
     <item>
       <title>[ENFORCEMENT] [Publication] Doing business in Australia - Competition and consumer law - Lexology</title>
       <link>https://www.lexology.com/library/detail.aspx?g=9916e969-1212-4e35-acfc-5d9ee77be2ff</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <category>Australia</category>
       <category>AI/ML</category>
       <category>Consumer Protection</category>
@@ -90,14 +49,55 @@
       ]]></content:encoded>
     </item>
     <item>
-      <title>[NEW LAW] [Law Firm] Digital Fairness Act What the first draft means for businesses - Bird &amp; Bird</title>
-      <link>https://www.twobirds.com/en/insights/2026/digital-fairness-act-what-the-first-draft-means-for-businesses</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Singapore</category>
+      <title>[NEW LAW] [Publication] Australian Privacy Law vs General Data Protection Regulation (GDPR): What Applies? - Lexology</title>
+      <link>https://www.lexology.com/library/detail.aspx?g=29d5d80c-7b81-4d2f-818d-c7564a9f58b2</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Australia</category>
       <category>AI/ML</category>
       <category>Data Privacy</category>
-      <category>E-commerce</category>
-      <description>Today’s rules form a patchwork: The Digital Services Act (“DSA”) bans dark patterns, but only on online platforms, and it steps back where consumer law or the General Data Protection Regulation ...</description>
+      <description>Australian law gives more limited rights to access and correct information. Fines: The General Data Protection Regulation (GDPR) fines up to €20 million or 4% of global turnover (whichever is higher), with a lower band of €10 million/2% for less serious breaches. Australian fines can reach $50 million for serious or repeated breaches, three times any profit made, or 30% of turnover. Privacy officers: The GDPR requires a dedicated Data Protection Officer in certain cases (like large-scale tracking or handling sensitive data).</description>
+      <content:encoded><![CDATA[
+        <h2>Key Takeaways</h2>
+        <ul>
+          <li>Review AI governance frameworks for Australia market requirements</li>
+          <li>Assess disclosure obligations for AI-powered features</li>
+        </ul>
+        <h2>Practical Impact</h2>
+        <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
+        <p><em>Country: <strong>Australia</strong> | Topics: <strong>AI/ML</strong>, <strong>Data Privacy</strong></em></p>
+        <p><a href="https://www.lexology.com/library/detail.aspx?g=29d5d80c-7b81-4d2f-818d-c7564a9f58b2">Read full article &rarr;</a></p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>[GUIDANCE] [Law Firm] Australian Artificial Intelligence (AI) regulatory update: November 2026 - What Executives and Boards need to know in November 2026 - MinterEllison</title>
+      <link>https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Australia</category>
+      <category>AI/ML</category>
+      <category>Contract Law</category>
+      <category>Corporate Governance</category>
+      <description>The Federal Government&#x27;s ‘Artificial Intelligence (AI) in Australia’s Interests&#x27; agenda is well underway, with plans to introduce legislation in the coming months. The Federal Government will legislate mandatory AI Standards for frontier AI, to be enforced by a new AI regulator. Australia’s Joint Select Committee ...</description>
+      <content:encoded><![CDATA[
+        <h2>Key Takeaways</h2>
+        <ul>
+          <li>Review AI governance frameworks for Australia market requirements</li>
+          <li>Assess disclosure obligations for AI-powered features</li>
+        </ul>
+        <h2>Practical Impact</h2>
+        <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
+        <p><em>Country: <strong>Australia</strong> | Topics: <strong>AI/ML</strong>, <strong>Contract Law</strong>, <strong>Corporate Governance</strong></em></p>
+        <p><a href="https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026">Read full article &rarr;</a></p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>[ANALYSIS] [Regulator] Media Statement On Recent Reported Cyber Incidents | Cyber Security Agency of Singapore</title>
+      <link>https://www.csa.gov.sg/news-events/press-releases/media-statement-on-recent-reported-cyber-incidents/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Singapore</category>
+      <category>AI/ML</category>
+      <category>Cybersecurity</category>
+      <category>IP</category>
+      <description>Since September, the average monthly number of reported cyber incidents has been three times the January–August average. These incidents do not appear to be part of coordinated campaigns targeting Singapore but reflect a broader global trend of opportunistic attacks.</description>
       <content:encoded><![CDATA[
         <h2>Key Takeaways</h2>
         <ul>
@@ -106,38 +106,18 @@
         </ul>
         <h2>Practical Impact</h2>
         <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
-        <p><em>Country: <strong>Singapore</strong> | Topics: <strong>AI/ML</strong>, <strong>Data Privacy</strong>, <strong>E-commerce</strong></em></p>
-        <p><a href="https://www.twobirds.com/en/insights/2026/digital-fairness-act-what-the-first-draft-means-for-businesses">Read full article &rarr;</a></p>
+        <p><em>Country: <strong>Singapore</strong> | Topics: <strong>AI/ML</strong>, <strong>Cybersecurity</strong>, <strong>IP</strong></em></p>
+        <p><a href="https://www.csa.gov.sg/news-events/press-releases/media-statement-on-recent-reported-cyber-incidents/">Read full article &rarr;</a></p>
       ]]></content:encoded>
     </item>
     <item>
-      <title>[ANALYSIS] [Publication] The global investigation maze: Key takeaways from Singapore - Lexology</title>
-      <link>https://www.lexology.com/library/detail.aspx?g=8dc58f5d-f044-4a3c-992f-a055bd6713e9</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Singapore</category>
-      <category>AML</category>
-      <category>Anti-Bribery</category>
-      <description>These themes were explored at a closed-door discussion, the third in an ongoing series hosted by Withers KhattarWong in Singapore. Led by Shashi Nathan, white-collar crime partner and joint managing partner at Withers KhattarWong, the session brought together in-house counsel, compliance professionals, investigators, risk advisers and corporate leaders to exchange views on the practical realities of managing investigations in an increasingly international environment. Building on insights from previous discussions on anti-corruption and anti-money laundering compliance, this session focused on the challenges of navigating investigations that span borders, regulatory regimes and stakeholder groups.</description>
-      <content:encoded><![CDATA[
-        <h2>Key Takeaways</h2>
-        <ul>
-          <li>Monitor regulatory developments in Singapore</li>
-          <li>Assess potential compliance obligations</li>
-        </ul>
-        <h2>Practical Impact</h2>
-        <p>Affects customer verification processes, transaction monitoring, and <strong>compliance</strong> program requirements.</p>
-        <p><em>Country: <strong>Singapore</strong> | Topics: <strong>AML</strong>, <strong>Anti-Bribery</strong></em></p>
-        <p><a href="https://www.lexology.com/library/detail.aspx?g=8dc58f5d-f044-4a3c-992f-a055bd6713e9">Read full article &rarr;</a></p>
-      ]]></content:encoded>
-    </item>
-    <item>
-      <title>[COURT DECISION] [Publication] Tag - The Japan Times</title>
-      <link>https://www.japantimes.co.jp/tag/corruption/?pgno=41</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <title>[NEW LAW] [Publication] intellectual property</title>
+      <link>https://www.japantimes.co.jp/tag/intellectual-property/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <category>Japan</category>
       <category>AI/ML</category>
-      <category>Anti-Bribery</category>
-      <description>Chief of U.S. Naval Forces Japan forced out in bribery scandal · The commander of U.S. Naval Forces Japan has been censured for “poor judgment and a failure of leadership” after a foreign ports contractor was found to have wined and dined senior officers to secure business. ... Chinese authorities on Monday executed a former mining tycoon connected to the eldest son of retired domestic security chief Zhou Yongkang, himself the focus of a high-profile corruption investigation, state media reported.</description>
+      <category>IP</category>
+      <description>The agriculture ministry aims to combat intellectual property infringement by imitation products amid a global boom in matcha. ... Over 43,000 Artificial Intelligence (AI)-generated images and videos that used celebrities’ likenesses without their consent were created over a two-month period last year. ... Hard-working Japanese businesses and creators are banding together to drive what is now one of Japan’s most valuable assets.</description>
       <content:encoded><![CDATA[
         <h2>Key Takeaways</h2>
         <ul>
@@ -146,38 +126,58 @@
         </ul>
         <h2>Practical Impact</h2>
         <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
-        <p><em>Country: <strong>Japan</strong> | Topics: <strong>AI/ML</strong>, <strong>Anti-Bribery</strong></em></p>
-        <p><a href="https://www.japantimes.co.jp/tag/corruption/?pgno=41">Read full article &rarr;</a></p>
+        <p><em>Country: <strong>Japan</strong> | Topics: <strong>AI/ML</strong>, <strong>IP</strong></em></p>
+        <p><a href="https://www.japantimes.co.jp/tag/intellectual-property/">Read full article &rarr;</a></p>
       ]]></content:encoded>
     </item>
     <item>
-      <title>[ENFORCEMENT] [Publication] Upcoming amendments to Indonesia&#x27;s Competition Law: Key changes for businesses - Lexology</title>
-      <link>https://www.lexology.com/library/detail.aspx?g=61bdb6a6-77d7-49e9-801f-117c16734103</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Indonesia</category>
-      <category>AI/ML</category>
+      <title>[COURT DECISION] [Publication] Lawmaker referred to prosecutors over alleged corruption, bribery - The Korea Times</title>
+      <link>https://www.koreatimes.co.kr/southkorea/politics/20261124/lawmaker-referred-to-prosecutors-over-alleged-corruption-bribery</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>South Korea</category>
       <category>Contract Law</category>
-      <category>Competition</category>
-      <description>To strengthen enforcement against horizontal agreements, the Bill also introduces Indonesia&#x27;s first formal leniency programme. Incentivising disclosure: The programme encourages businesses to voluntarily disclose their involvement in specific anti-competitive conduct (such as price fixing, market allocation, production restrictions, conspiracies and exclusive dealings) and cooperate with KPPU investigations.</description>
+      <category>Fintech</category>
+      <category>Anti-Bribery</category>
+      <description>Police on Tuesday referred independent lawmaker Kim Byung-kee to prosecutors over various corruption allegations, such as taking bribes. Kim, formerly of the ruling Democratic Party of Korea (DPK), faces allegations of accepting tens of millions of won in exchange for legislative favors for cryptocurrency exchange Bithumb and a transport system company.</description>
       <content:encoded><![CDATA[
         <h2>Key Takeaways</h2>
         <ul>
-          <li>Review AI governance frameworks for Indonesia market requirements</li>
+          <li>Review standard terms for South Korea enforceability</li>
+          <li>Assess liability limitation and indemnification clauses</li>
+        </ul>
+        <h2>Practical Impact</h2>
+        <p>Affects standard terms, limitation of liability clauses, auto-renewal provisions, and subscription agreements.</p>
+        <p><em>Country: <strong>South Korea</strong> | Topics: <strong>Contract Law</strong>, <strong>Fintech</strong>, <strong>Anti-Bribery</strong></em></p>
+        <p><a href="https://www.koreatimes.co.kr/southkorea/politics/20261124/lawmaker-referred-to-prosecutors-over-alleged-corruption-bribery">Read full article &rarr;</a></p>
+      ]]></content:encoded>
+    </item>
+    <item>
+      <title>[NEW LAW] [Publication] US to curb China&#x27;s access to Artificial Intelligence (AI) chips as Trump heads to Asia - Nikkei Asia</title>
+      <link>https://asia.nikkei.com/business/technology/artificial-intelligence/us-to-curb-china-s-access-to-ai-chips-as-trump-heads-to-asia</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Global/Extraterritorial</category>
+      <category>AI/ML</category>
+      <category>IP</category>
+      <description>The new regulation also formally rescinds a Biden-era rule that limited global access to Artificial Intelligence (AI) chips through licensing requirements.</description>
+      <content:encoded><![CDATA[
+        <h2>Key Takeaways</h2>
+        <ul>
+          <li>Review AI governance frameworks for Global/Extraterritorial market requirements</li>
           <li>Assess disclosure obligations for AI-powered features</li>
         </ul>
         <h2>Practical Impact</h2>
         <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
-        <p><em>Country: <strong>Indonesia</strong> | Topics: <strong>AI/ML</strong>, <strong>Contract Law</strong>, <strong>Competition</strong></em></p>
-        <p><a href="https://www.lexology.com/library/detail.aspx?g=61bdb6a6-77d7-49e9-801f-117c16734103">Read full article &rarr;</a></p>
+        <p><em>Country: <strong>Global/Extraterritorial</strong> | Topics: <strong>AI/ML</strong>, <strong>IP</strong></em></p>
+        <p><a href="https://asia.nikkei.com/business/technology/artificial-intelligence/us-to-curb-china-s-access-to-ai-chips-as-trump-heads-to-asia">Read full article &rarr;</a></p>
       ]]></content:encoded>
     </item>
     <item>
-      <title>[ANALYSIS] [Publication] Asia Pacific: New US Rules Reshape Digital Infrastructure Financings - Lexology</title>
-      <link>https://www.lexology.com/library/detail.aspx?g=ae2d500e-8950-49d8-834f-b61f6493fd3d</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <title>[ANALYSIS] [Publication] New US Artificial Intelligence (AI) and data centre curbs threaten South-east Asia’s tech ambitions</title>
+      <link>https://www.straitstimes.com/business/new-us-ai-and-data-centre-curbs-threaten-south-east-asias-tech-ambitions</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <category>Global/Extraterritorial</category>
       <category>AI/ML</category>
-      <description>Formally rescinds the Biden-era Artificial Intelligence (AI) Diffusion Rule. Southeast Asia is in the front line given four of the five countries BIS has named as diversion risks, namely Singapore, Malaysia, Indonesia and Thailand, are the region&#x27;s principal data centre ...</description>
+      <description>The US restrictions on access to computing power can affect data centre investment across South-east Asia. ... US rules now limit Artificial Intelligence (AI) chip shipments and overseas data centre access for China, risking a split between US and Chinese tech systems.</description>
       <content:encoded><![CDATA[
         <h2>Key Takeaways</h2>
         <ul>
@@ -187,32 +187,13 @@
         <h2>Practical Impact</h2>
         <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
         <p><em>Country: <strong>Global/Extraterritorial</strong> | Topics: <strong>AI/ML</strong></em></p>
-        <p><a href="https://www.lexology.com/library/detail.aspx?g=ae2d500e-8950-49d8-834f-b61f6493fd3d">Read full article &rarr;</a></p>
+        <p><a href="https://www.straitstimes.com/business/new-us-ai-and-data-centre-curbs-threaten-south-east-asias-tech-ambitions">Read full article &rarr;</a></p>
       ]]></content:encoded>
     </item>
     <item>
-      <title>[ANALYSIS] [Publication] US to curb Chinese access to Artificial Intelligence (AI) chips as Trump heads to Asia - The Business Times</title>
-      <link>https://www.businesstimes.com.sg/international/asean/us-curb-chinese-access-ai-chips-trump-heads-asia</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Global/Extraterritorial</category>
-      <category>AI/ML</category>
-      <description>The new rule restricts shipments of advanced chips to South-east Asian countries such as Malaysia, Singapore and Thailand, which Chinese companies have used to access computing power to train Artificial Intelligence (AI) models.</description>
-      <content:encoded><![CDATA[
-        <h2>Key Takeaways</h2>
-        <ul>
-          <li>Review AI governance frameworks for Global/Extraterritorial market requirements</li>
-          <li>Assess disclosure obligations for AI-powered features</li>
-        </ul>
-        <h2>Practical Impact</h2>
-        <p>Influences AI feature development, disclosure requirements, and liability frameworks for AI-powered services.</p>
-        <p><em>Country: <strong>Global/Extraterritorial</strong> | Topics: <strong>AI/ML</strong></em></p>
-        <p><a href="https://www.businesstimes.com.sg/international/asean/us-curb-chinese-access-ai-chips-trump-heads-asia">Read full article &rarr;</a></p>
-      ]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Regulatory Tracker - 22 November 2026</title>
+      <title>AI Regulatory Tracker - 29 November 2026</title>
       <link>https://legal-digest.local/ai-tracker</link>
-      <pubDate>Mon, 23 Nov 2026 00:35:15 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 01:45:18 +0000</pubDate>
       <category>AI Regulation</category>
       <category>APAC</category>
       <description>AI governance and regulatory developments across 10 APAC jurisdictions.</description>
@@ -227,24 +208,24 @@
         
             <div style="margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid #eee;">
               <p style="margin: 0 0 4px 0;"><strong>🇦🇺 Australia</strong></p>
-              <p style="margin: 0 0 8px 0; font-weight: 600;">When Competition Meets Consumer Protection: Europe’s Expanding Playbook on Algorithmic Pricing | Freshfields</p>
-              <p style="margin: 0 0 8px 0; color: #666;">Finally, competition authorities may take unlawful personalized pricing behavior under the General Data Protection Regulation (General Data Protection Regulation (GDPR)) into account when establishing...</p>
-              <p style="margin: 0;"><a href="https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/when-competition-meets-consumer-protection-europes-expanding-playbook-on-algori-102o8iv">Read more &rarr;</a></p>
+              <p style="margin: 0 0 8px 0; font-weight: 600;">Australian Artificial Intelligence (AI) regulatory update: November 2026 - What Executives and Boards need to know in November 2026 - MinterEllison</p>
+              <p style="margin: 0 0 8px 0; color: #666;">The Federal Government&#x27;s ‘Artificial Intelligence (AI) in Australia’s Interests&#x27; agenda is well underway, with plans to introduce legislation in the coming months. The Federal Government will legislat...</p>
+              <p style="margin: 0;"><a href="https://www.minterellison.com/articles/australian-ai-regulatory-update-november-2026">Read more &rarr;</a></p>
             </div>
 
         <p style="margin-top: 16px; font-size: 0.9em; color: #666;"><em>AI stories identified based on content analysis. Includes AI governance, algorithmic regulation, foundation models, and automated decision-making.</em></p>
       ]]></content:encoded>
     </item>
     <item>
-      <title>Region Insights - 22 November 2026</title>
+      <title>Region Insights - 29 November 2026</title>
       <link>https://legal-digest.local/insights</link>
-      <pubDate>Mon, 23 Nov 2026 00:35:15 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 01:45:18 +0000</pubDate>
       <category>Analysis</category>
       <category>APAC</category>
       <description>Cross-jurisdictional trends and upcoming regulatory developments for the week.</description>
       <content:encoded><![CDATA[
         <h2>Regional Trends &amp; Analysis</h2>
-        <p>AI/ML Focus: Multiple jurisdictions advancing AI governance frameworks<br/>Cross-border impacts: AI/ML developments affecting multinational operations and compliance strategies.<br/>Upcoming: Multiple consultation periods and implementation deadlines across 2 jurisdictions.</p>
+        <p>AI/ML Focus: Multiple jurisdictions advancing AI governance frameworks<br/>Cross-border impacts: Contract Law developments affecting multinational operations and compliance strategies.<br/>Upcoming: Key consultation period or deadline mentioned in featured developments.</p>
         <p><em>Analysis based on this week's regulatory developments across APAC.</em></p>
       ]]></content:encoded>
     </item>
